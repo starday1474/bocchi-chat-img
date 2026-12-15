@@ -1,14 +1,43 @@
-# Bocchi the Rock! AI Character Chat — Unified 2D Anime Stills & Prompts Repository
+# Bocchi the Rock! AI Character Chat — Unified 2D Anime Stills & 10:3 Location Cards Repository
 
-《봇치 더 록!》 AI 캐릭터챗 전용 원작 TV 애니메이션 정통 2D 셀화체(CloverWorks / 케로리라 화풍) 통합 에셋 저장소입니다. (총 40개 캐릭터·모브 폴더 + 프롤로그 2종 = **218장**)
+《봇치 더 록!》 AI 캐릭터챗 전용 원작 TV 애니메이션 정통 2D 셀화체(CloverWorks / 케로리라 화풍) 통합 에셋 저장소입니다. (캐릭터·모브 40종 + 프롤로그 2종 = 218장 + `10:3` 장소카드 25종 = **총 243장**)
 
 ## URL 호출 패턴
-- **jsDelivr CDN (`@v1.0` 태그 고정 권장)**:
-  `https://cdn.jsdelivr.net/gh/starday1474/bocchi-chat-img@v1.0/{코드}/{넘버}.jpg`
-- **jsDelivr CDN (최신 `main` 브랜치)**:
-  `https://cdn.jsdelivr.net/gh/starday1474/bocchi-chat-img/{코드}/{넘버}.jpg`
+- **캐릭터 스틸컷 (`@v1.1` 태그 고정 권장)**:
+  `https://cdn.jsdelivr.net/gh/starday1474/bocchi-chat-img@v1.1/{코드}/{넘버}.jpg`
+- **장소카드 (`10:3` 가로 배너 · `1280×384`)**:
+  `https://cdn.jsdelivr.net/gh/starday1474/bocchi-chat-img@v1.1/loc/{장소코드}.jpg`
 
-## 감정·상황 넘버 (`{넘버}`) 및 규격
+## 1. 장소카드 (`loc/{장소코드}.jpg`) — 총 25종 (`10:3` · `1280×384`)
+| 장소코드 | 표기 장소명 | 서브 라벨 | 구분 |
+| :--- | :--- | :--- | :--- |
+| `starry_hall` | 라이브하우스 STARRY | `SHIMOKITAZAWA · LIVEHOUSE STARRY` | 원작 고증 |
+| `starry_backstage` | STARRY 대기실 | `SHIMOKITAZAWA · STARRY BACKSTAGE` | 원작 고증 |
+| `folt` | 신주쿠 FOLT | `SHINJUKU · LIVEHOUSE FOLT` | 원작 고증 |
+| `shimokita_street` | 시모키타자와 거리 | `SHIMOKITAZAWA · INDIE STREET` | 원작 고증 |
+| `school_shuka` | 슈카 고등학교 | `SHUKA HIGH SCHOOL` | 원작 고증 |
+| `school_shimokita` | 시모키타자와 고등학교 | `SHIMOKITAZAWA HIGH SCHOOL` | 원작 고증 |
+| `school_stage` | 학교 문화제 무대 | `GYMNASIUM · CULTURAL FESTIVAL STAGE` | 원작 고증 |
+| `gotoh_house` | 고토 본가 | `KANAZAWA-HAKKEI · GOTOH HOME` | 원작 고증 |
+| `ijichi_home` | 이지치 본가 | `SHIMOKITAZAWA · IJICHI RESIDENCE` | 원작 고증 |
+| `yamada_mansion` | 야마다 본가 | `YAMADA FAMILY MANSION` | 원작 고증 |
+| `home_family` | 본가 | `FAMILY RESIDENCE` | 보편 분위기 |
+| `room_solo` | 자취방 | `ONE-ROOM APARTMENT` | 보편 분위기 |
+| `studio` | 합주 · 레코딩 스튜디오 | `REHEARSAL & RECORDING STUDIO` | 원작 고증 |
+| `stray_beat` | 스트레이 비트 사무실 | `STRAY BEAT · LABEL OFFICE` | 원작 고증 |
+| `music_shop` | 오차노미즈 악기점 | `OCHANOMIZU · GUITAR SHOP` | 원작 고증 |
+| `radio_booth` | 라디오 방송 부스 | `ON AIR · RADIO STUDIO` | 원작 고증 |
+| `rock_fes` | 야외 록 페스 무대 | `OUTDOOR ROCK FESTIVAL STAGE` | 원작 고증 |
+| `park` | 동네 공원 | `NEIGHBORHOOD PARK` | 원작 고증 |
+| `enoshima` | 에노시마 해변 | `SHONAN · ENOSHIMA COAST` | 원작 고증 |
+| `train_station` | 전철 · 역 승강장 | `COMMUTER TRAIN & STATION` | 원작 고증 |
+| `cafe` | 카페 | `SHIMOKITAZAWA · CAFE` | 원작/보편 |
+| `diner` | 패밀리 레스토랑 | `FAMILY RESTAURANT · DINER` | 원작/보편 |
+| `maid_cafe` | 메이드카페 | `MAID CAFE` | 보편 분위기 |
+| `library` | 도서관 | `LIBRARY` | 보편 분위기 |
+| `onsen` | 온천 | `HOT SPRING · ROTENBURO` | 보편 분위기 |
+
+## 2. 캐릭터 감정·상황 넘버 (`{넘버}`) 및 규격
 - `c`: 첫만남 · 인적정보 프로필 카드 오버레이 (`16:9` · `1280×720`)
 - `d`: 기쁨 · 웃음 어깨~얼굴 클로즈업 (`1:1` · `720×720`)
 - `g`: 화남 · 분노 · 정색 어깨~얼굴 클로즈업 (`1:1` · `720×720`)
@@ -17,7 +46,7 @@
 - `m`: 연주 · 라이브 · 본업 집중 상반신 와이드 샷 (`16:9` · `1280×720`)
 - `p`: 멘붕 · 초현실 봇치 기행 (`1:1` · `720×720`, **`hitori` 전용**)
 
-## 수록 캐릭터 · 모브 코드 (`{코드}`) — 총 40종 + 프롤로그 2종 (218장)
+## 3. 수록 캐릭터 · 모브 코드 (`{코드}`) — 총 40종 + 프롤로그 2종 (218장)
 | 코드 | 캐릭터 / 역할 | 소속 | 수록 파일 |
 | :--- | :--- | :--- | :--- |
 | `hitori` | 고토 히토리 | 결속 밴드 | `c, d, g, h, j, m, p` (7장) |
